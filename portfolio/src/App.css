@@ -1,0 +1,293 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #f5f5f5); /* soft gradient background */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+/* Hero / Intro Section */
+.intro-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 10px 40px 10px;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 1000px; 
+}
+
+.intro-text {
+  flex: 1;
+}
+
+.intro-text h1 {
+  font-size: 2.5em;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.intro-text .highlight {
+  color: #007bff;
+}
+
+.intro-text p {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.cta {
+  display: flex;
+  gap: 12px;
+}
+
+.cta input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1em;
+  flex: 1;
+}
+
+.cta button {
+  padding: 12px 25px;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s;
+}
+
+.cta button:hover {
+  background-color: #000000;
+  transform: scale(1.05);
+}
+
+.intro-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.intro-image img {
+  width: 100%;
+  border-radius: 50% 0 50% 0; 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+  clip-path: polygon(
+    0% 0%, 
+    100% 0%, 
+    100% 85%, 
+    85% 100%, 
+    0% 100%
+  );
+  transition: transform 0.5s ease;
+}
+
+.intro-image img:hover {
+  transform: scale(1.05) rotate(1deg);
+}
+/* Specialization */
+.specialization-section {
+  padding: 50px 10%;
+  text-align: center;
+  background: #ffffff;
+}
+
+ .specialization-section h2 { 
+  font-size: 2rem;
+   margin-bottom: 50px; 
+   color: #000000; 
+  }
+
+
+.skills-icons {
+  display: flex;
+  justify-content: space-between; 
+  gap: 120px; 
+  flex-wrap: wrap;
+}
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 2.5rem;
+  color: #007bff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.skill p {
+  font-weight: 600;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.skill:hover {
+  transform: translateY(-10px);
+  color: #000000; 
+}
+
+
+/* Responsive for Hero Section */
+@media (max-width: 768px) {
+  .intro-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .intro-text h1 {
+    font-size: 2em;
+  }
+
+  .intro-image img {
+    width: 220px;
+    margin-top: 20px;
+  }
+
+  .cta {
+    flex-direction: column;
+  }
+
+  .cta input, .cta button {
+    width: 100%;
+  }
+}
+
+/* App container */
+.App {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  padding: 40px 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+/* Projects section */
+.projects-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Project card */
+.project-card {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Project image */
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Project title */
+.project-card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.3em;
+  color: #000000;
+}
+
+/* Project description */
+.project-card p {
+  font-size: 0.95em;
+  color: #555;
+  padding: 0 15px;
+  flex-grow: 1;
+}
+
+/* Project link button */
+.project-card a {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.project-card a:hover {
+  background-color: #000000;
+  transform: scale(1.05);
+}
+
+/* Social media section */
+.social-media {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social-media a {
+  color: #007bff;
+  font-size: 1.8em;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.social-media a:hover {
+  transform: scale(1.2);
+  color: #0056b3;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+  .App {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  .project-card {
+    width: 90%;
+  }
+
+  header h1 {
+    font-size: 2em;
+    gap: 10px;
+  }
+
+  header h1 img {
+    width: 55px;
+    height: 55px;
+  }
+}
+
